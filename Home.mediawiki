@@ -1,0 +1,16 @@
+Welcome to the system wiki!
+==wikisystem==
+__NOTOC__
+<center>
+[[wikipedia:wikisystem|the system wikipedia]]
+</center>
+{{
+|*welcome the system wiki
+|*wikisystem direct
+|*wikisystem logs
+|*wikisystem book
+|*wikisystem pollices
+|*wikisystem copyright
+|*wikisystem ©BY-H-O-I(licenses)
+}}
+[[Category:wikisystem]].
