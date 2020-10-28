@@ -1,5 +1,5 @@
-Welcome to the system wiki!
-==wikisystem==
+==Welcome to the system wiki==
+{{Wikisystem}}
 __NOTOC__
 <center>
 [[wikipedia:wikisystem|the system wikipedia]]
